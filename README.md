@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Anjum Altaf Khan 👋
+**Business Intelligence & Power BI Analyst | EdTech Developer | IT Instructor**
 
-<!--
-**raakhan101-max/raakhan101-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🏆 Certifications
+- **Microsoft Power BI Desktop for Business Intelligence** — *Maven Analytics / Udemy* (Nov 2026)  
+  - 17-hour hands-on certification covering Power Query ETL, Star Schema Data Modeling, DAX, Time Intelligence, Row-Level Security (RLS), and Power BI Service.
+  - [Verify Certificate] [https://www.udemy.com/certificate/UC-efd690dd-0b31-4ef4-8dd4-cf4376770618/]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Work
+- **MDCATHub (`mdcathub.com`)** — Full-stack EdTech assessment & analytics platform built with Python, HTML/CSS/JS, Render, and Cloudflare.
+- **TradeNova Analytics (Power BI)** — Executive sales, profit, product drill-through, geospatial maps, and automated DAX Data Dictionary (`INFO.VIEW.*`).
+- **KSA Banking Credit Risk & Telecom Churn Dashboards (Power BI)** — Star Schema models, Cohort/Churn analytics, Row-Level Security (RLS), and mobile layouts.
