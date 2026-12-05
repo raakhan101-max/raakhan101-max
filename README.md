@@ -1,5 +1,5 @@
 # Hi, I'm Anjum Altaf Khan 👋
-**Business Intelligence & Power BI Analyst | EdTech Developer | IT Instructor**
+**Power BI Data Analyst | EdTech Developer | IT Trainer**
 
 ---
 
